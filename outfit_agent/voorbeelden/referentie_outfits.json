@@ -1,0 +1,28 @@
+{
+  "outfits": [
+    {
+      "title": "Smart business – grijs & navy",
+      "occasion": "Zakelijke afspraak / diner, herfst-winter",
+      "styling_notes": "Een gestructureerd grijs colbert van Corneliani met een navy kasjmier coltrui geeft een strakke maar ontspannen look zonder das. De navy pantalon houdt de lijn rustig en de zwarte Prada derby's maken het formeel genoeg voor elk zakelijk diner.",
+      "items": [
+        {"brand": "corneliani", "product_name": "Wollen colbert met micro-dessin", "garment": "blazer", "color_hex": "#4A5263", "secondary_color_hex": "#7B8496", "pattern": "micro_dot", "price_eur_estimate": 1295},
+        {"brand": "vesper", "product_name": "Kasjmier coltrui", "garment": "turtleneck_knit", "color_hex": "#141B2B", "pattern": "solid", "price_eur_estimate": 289},
+        {"brand": "jacob-cohen", "product_name": "Wollen pantalon slim fit", "garment": "tailored_trousers", "color_hex": "#1B2233", "pattern": "solid", "price_eur_estimate": 395},
+        {"brand": "prada", "product_name": "Geborsteld leren derby", "garment": "derby", "color_hex": "#111111", "pattern": "leather", "price_eur_estimate": 950}
+      ]
+    },
+    {
+      "title": "Krijtstreep double-breasted",
+      "occasion": "Gala, bruiloft of belangrijke zakelijke presentatie",
+      "styling_notes": "Een bruine double-breasted krijtstreep van Hugo Boss met een gesteven wit overhemd. De bordeaux zijden das van Corneliani pakt de kleur van de achtergrond op; een witte pochette houdt het klassiek. Afgemaakt met gepoetste zwarte Prada derby's.",
+      "items": [
+        {"brand": "hugo-boss", "product_name": "Double-breasted krijtstreep colbert", "garment": "double_breasted_blazer", "color_hex": "#3F3833", "secondary_color_hex": "#A89E92", "pattern": "pinstripe", "price_eur_estimate": 599},
+        {"brand": "hugo-boss", "product_name": "Wit overhemd met cutaway kraag", "garment": "dress_shirt", "color_hex": "#F4F4F2", "pattern": "solid", "price_eur_estimate": 129},
+        {"brand": "corneliani", "product_name": "Zijden das bordeaux", "garment": "tie", "color_hex": "#5A1622", "pattern": "solid", "price_eur_estimate": 165},
+        {"brand": "corneliani", "product_name": "Witte zijden pochette", "garment": "pocket_square", "color_hex": "#F7F7F5", "pattern": "solid", "price_eur_estimate": 85},
+        {"brand": "hugo-boss", "product_name": "Pantalon met plooien, krijtstreep", "garment": "pleated_trousers", "color_hex": "#3F3833", "secondary_color_hex": "#A89E92", "pattern": "pinstripe", "price_eur_estimate": 279},
+        {"brand": "prada", "product_name": "Geborsteld leren derby", "garment": "derby", "color_hex": "#111111", "pattern": "leather", "price_eur_estimate": 950}
+      ]
+    }
+  ]
+}

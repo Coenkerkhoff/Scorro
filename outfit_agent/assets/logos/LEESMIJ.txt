@@ -1,0 +1,4 @@
+Zet hier de echte merklogo's neer als transparante PNG, met de slug als bestandsnaam:
+  prada.png, hugo-boss.png, corneliani.png, jacob-cohen.png, vesper.png, ...
+(zie brands.py voor alle slugs). Een logo hier vervangt automatisch het getekende woordmerk,
+zowel in de PNG als in het PowerPoint/Canva-bestand.
